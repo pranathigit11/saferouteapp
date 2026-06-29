@@ -1,0 +1,75 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f5f7;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  width: 300px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  color: #333;
+  font-size: 22px;
+  text-align: center;
+}
+
+.search-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.search-group input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-group button {
+  padding: 10px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.search-group button:hover {
+  background: #0056d2;
+}
+
+.hint {
+  color: #777;
+  font-size: 13px;
+  margin-top: auto;
+}
+
+.map {
+  flex: 1;
+  position: relative;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
